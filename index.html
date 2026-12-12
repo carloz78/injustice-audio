@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Injustice Audio · Plugins gratis para gabber y hardcore</title>
-<meta name="description" content="Once plugins VST3 gratis para Windows y FL Studio: instrumentos y efectos para gabber, hardcore, hardstyle y rave, y la familia Analogic (channel strip de bulbo, compresores, cinta y EQ pasivo) para mezclar cualquier género.">
+<meta name="description" content="Doce plugins VST3 gratis para Windows y FL Studio: instrumentos y efectos para gabber, hardcore, hardstyle y rave, y la familia Analogic (compresor FET, channel strip de bulbo, compresores, cinta y EQ pasivo) para mezclar cualquier género.">
 <meta property="og:title" content="Injustice Audio · Plugins gratis para gabber y hardcore">
 <meta property="og:description" content="Kicks, leads, bajos, compresor, EQ y distorsión VST3. Descarga gratis.">
 <meta property="og:type" content="website">
@@ -463,7 +463,7 @@ header.sitio{view-transition-name:cabecera}
         <a class="boton fantasma" href="#/instalar">Cómo instalar</a>
       </div>
       <div class="cifras">
-        <div><b>11</b>plugins</div>
+        <div><b>12</b>plugins</div>
         <div><b>VST3</b>Windows 64 bits</div>
         <div><b>$0</b>para siempre</div>
       </div>
@@ -610,6 +610,11 @@ header.sitio{view-transition-name:cabecera}
 <script>
 var BASE="https://github.com/carloz78/injustice-audio/releases/latest/download/";
 var P=[
+ {id:"ia-1176",nombre:"IA 1176 Rev E",cat:"analogic",tipo:"Compresor FET",acento:"#e8a33a",img:"ia-1176.jpg",w:2006,h:525,
+  corto:"El compresor FET más rápido: ataque instantáneo y mucho carácter.",
+  lema:"Un compresor FET clásico: ataca rapidísimo, controla picos sin piedad y le da presencia y agresividad a voces, baterías y bajos.",
+  car:["Input y output al estilo clásico: el input decide cuánto comprime","Attack de 1 a 7 y release de 1 a 7","Ratios 4, 8, 12 y 20","VU iluminado con lectura de GR, +4, +8 y presets con buscador"],
+  arch:"IA-1176-Setup.exe"},
  {id:"ia-emberline",nombre:"IA Emberline",cat:"analogic",tipo:"Channel strip de bulbo",acento:"#f08a24",img:"ia-emberline.jpg",w:2006,h:755,
   corto:"Preamp de bulbo, compresor óptico, EQ pasivo y de-esser en un solo plugin.",
   lema:"Un channel strip de bulbo para dejar lista una voz en un solo plugin: preamp con carácter, compresor óptico antes del preamp, EQ pasivo de tres bandas, de-esser y transformador.",
@@ -667,6 +672,7 @@ var P=[
   arch:"LOWCORE-Setup.exe"}
 ];
 var EXTRA={
+ "ia-1176":{nuevo:1,ideal:["Voces","Baterías","Bajos","Room mics"]},
  "ia-emberline":{nuevo:1,ideal:["Voces","Bajo DI","Guitarras","Baterías"]},
  "ia-tonepress":{nuevo:1,ideal:["Voces","Bajos","Buses","Baterías"]},
  "ia-tapeform":{nuevo:1,ideal:["Master","Bus de batería","Synths","Kicks"]},
@@ -681,13 +687,13 @@ var EXTRA={
 };
 P.forEach(function(p){var e=EXTRA[p.id]||{};p.nuevo=!!e.nuevo;p.ideal=e.ideal||[]});
 var B=[
- {id:"analogic",nombre:"Analogic Series",tipo:"New Family · 5 plugins",items:["ia-emberline","ia-tonepress","ia-tapeform","ia-velvet-eq","ia-glueform"],
-  lema:"Equipo de estudio clásico para mezclar cualquier género: channel strip, compresor, cinta, EQ y compresor de bus."},
+ {id:"analogic",nombre:"Analogic Series",tipo:"New Family · 6 plugins",items:["ia-1176","ia-emberline","ia-tonepress","ia-tapeform","ia-velvet-eq","ia-glueform"],
+  lema:"Equipo de estudio clásico para mezclar cualquier género: channel strip, compresor FET, compresor híbrido, cinta, EQ y compresor de bus."},
  {id:"instrumentos",nombre:"Bundle de instrumentos",tipo:"3 instrumentos",items:["gabberdrive","ravecore","lowcore"],
   lema:"Kick, lead y bajo: la base de un track de gabber en tres plugins."},
  {id:"efectos",nombre:"Bundle de efectos",tipo:"3 efectos",items:["comp-core","eq-guide","distortion-core"],
   lema:"Compresión, ecualización y distorsión para darle cuerpo y agresividad a tu mezcla."},
- {id:"completo",nombre:"Colección completa",tipo:"11 plugins",items:["gabberdrive","ravecore","lowcore","comp-core","eq-guide","distortion-core","ia-emberline","ia-tonepress","ia-tapeform","ia-velvet-eq","ia-glueform"],
+ {id:"completo",nombre:"Colección completa",tipo:"12 plugins",items:["gabberdrive","ravecore","lowcore","comp-core","eq-guide","distortion-core","ia-1176","ia-emberline","ia-tonepress","ia-tapeform","ia-velvet-eq","ia-glueform"],
   lema:"Todo Injustice Audio de una vez: instrumentos, efectos y la familia Analogic, todo gratis."}
 ];
 function norm(t){return String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim()}
